@@ -6,9 +6,87 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.text.Font?>
 <AnchorPane xmlns="http://javafx.com/javafx"
             xmlns:fx="http://javafx.com/fxml"
             fx:controller="controller.LoginPageController"
-            prefHeight="400.0" prefWidth="600.0">
+            stylesheets="@../css/loginCss.css"
+            styleClass="login-root">
 
+    <StackPane AnchorPane.topAnchor="0"
+               AnchorPane.bottomAnchor="0"
+               AnchorPane.leftAnchor="0"
+               AnchorPane.rightAnchor="0">
+
+        <VBox alignment="CENTER"
+              spacing="28"
+              prefWidth="480"
+              maxWidth="480"
+              styleClass="login-card">
+
+            <padding>
+                <Insets top="50" right="55" bottom="50" left="55"/>
+            </padding>
+
+            <VBox alignment="CENTER" spacing="12">
+                <Label text="ReTech" styleClass="logo-text"/>
+                <Label text="REPAIR &amp; SERVICE MANAGEMENT"
+                       styleClass="subtitle-text"/>
+            </VBox>
+
+            <VBox alignment="CENTER" spacing="10">
+                <Label text="Welcome Back" styleClass="welcome-text"/>
+                <Label text="Sign in to continue to your account"
+                       styleClass="description-text"/>
+            </VBox>
+
+            <VBox spacing="20">
+
+                <VBox spacing="10">
+                    <Label text="Email Address" styleClass="field-label"/>
+                    <TextField fx:id="txtEmail"
+                               promptText="Enter your email address"
+                               prefHeight="55"
+                               styleClass="input-field"/>
+                </VBox>
+
+                <VBox spacing="10">
+                    <Label text="Password" styleClass="field-label"/>
+                    <PasswordField fx:id="txtPassword"
+                                   promptText="Enter your password"
+                                   prefHeight="55"
+                                   styleClass="input-field"/>
+                </VBox>
+
+                <HBox alignment="CENTER_LEFT" spacing="10">
+                    <CheckBox fx:id="chkRememberMe"
+                              text="Remember me"
+                              styleClass="remember-checkbox"/>
+
+                    <Region HBox.hgrow="ALWAYS"/>
+
+                    <Hyperlink fx:id="linkForgotPassword"
+                               text="Forgot Password?"
+                               styleClass="forgot-link"/>
+                </HBox>
+
+                <Button fx:id="btnSignIn"
+                        text="SIGN IN"
+                        maxWidth="Infinity"
+                        prefHeight="55"
+                        styleClass="login-button"/>
+
+            </VBox>
+
+            <VBox alignment="CENTER" spacing="10">
+                <Label text="ReTech Management System"
+                       styleClass="footer-text"/>
+                <Label text="© 2026 ReTech. All rights reserved."
+                       styleClass="copyright-text"/>
+            </VBox>
+
+        </VBox>
+
+    </StackPane>
 </AnchorPane>
