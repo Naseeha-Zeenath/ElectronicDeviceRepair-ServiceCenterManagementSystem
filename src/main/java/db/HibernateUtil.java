@@ -1,5 +1,5 @@
-package db;
 
+package db;
 
 import entity.User;
 import org.hibernate.Session;
@@ -8,12 +8,41 @@ import org.hibernate.cfg.Configuration;
 
 public class HibernateUtil {
 
-    public static Session getSession(){
-        Configuration configuration = new Configuration().configure()
-                .addAnnotatedClass(User.class);
+    private static SessionFactory sessionFactory;
+    private static HibernateUtil instance;
 
-        SessionFactory sessionFactory = configuration.buildSessionFactory();
+    private HibernateUtil() {
+        try {
+            Configuration configuration =
+                    new Configuration().configure();
 
+            configuration.addAnnotatedClass(User.class);
+
+            sessionFactory = configuration.buildSessionFactory();
+
+            System.out.println("SessionFactory created successfully");
+
+        } catch (Exception e) {
+            throw new RuntimeException(
+                    "SessionFactory creation failed", e);
+        }
+    }
+
+    public static HibernateUtil getInstance() {
+        if (instance == null) {
+            instance = new HibernateUtil();
+        }
+
+        return instance;
+    }
+
+    public Session getSession() {
         return sessionFactory.openSession();
+    }
+
+    public void shutdown() {
+        if (sessionFactory != null && !sessionFactory.isClosed()) {
+            sessionFactory.close();
+        }
     }
 }

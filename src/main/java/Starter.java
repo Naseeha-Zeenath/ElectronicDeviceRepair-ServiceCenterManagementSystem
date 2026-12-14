@@ -10,7 +10,7 @@ public class Starter extends Application {
 
     @Override
     public void start(Stage stage) throws Exception {
-        db.HibernateUtil.getSession().close();
+        db.HibernateUtil.getInstance().getSession().close();
         SceneManager.setStage(stage);
         SceneManager.switchPage("/view/Login_page.fxml");
     }
