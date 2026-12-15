@@ -1,12 +1,14 @@
 package controller.Login;
 
 
+import dto.LoginDTO;
+
 public class LoginController {
 
-    public void login(String userName,String password) {
+    public void login(LoginDTO loginDTO) {
 
-        System.out.println("Username: " + userName);
-        System.out.println("Password :" + password);
+        System.out.println("Username: " + loginDTO.getUsername());
+        System.out.println("Password :" + loginDTO.getPassword());
 
     }
 }

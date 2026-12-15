@@ -1,6 +1,7 @@
 package controller;
 
 import controller.Login.LoginController;
+import dto.LoginDTO;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.scene.control.Button;
@@ -8,6 +9,7 @@ import javafx.scene.control.CheckBox;
 import javafx.scene.control.Hyperlink;
 import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
+import javafx.scene.control.Alert;
 
 public class LoginPageController {
 
@@ -31,13 +33,42 @@ public class LoginPageController {
     @FXML
     void btnSignInOnAction(ActionEvent event) {
 
-        loginController.login(txtUserName.getText(),txtPassword.getText());
+        if (txtUserName.getText().isEmpty()) {
+
+            showAlert("Please enter your username!");
+
+        } else if (txtPassword.getText().isEmpty()) {
+
+            showAlert("Please enter your password!");
+
+        } else {
+
+            LoginDTO loginDTO = new LoginDTO();
+
+            loginDTO.setUsername(txtUserName.getText());
+            loginDTO.setPassword(txtPassword.getText());
+
+            loginController.login(loginDTO);
+
+        }
 
     }
 
     @FXML
     void linkForgotPasswordOnAction(ActionEvent event) {
+//TODO
+    }
 
+
+    private void showAlert(String message) {
+
+        Alert alert = new Alert(Alert.AlertType.WARNING);
+
+        alert.setTitle("Login Validation");
+        alert.setHeaderText(null);
+        alert.setContentText(message);
+
+        alert.showAndWait();
     }
 
 }
