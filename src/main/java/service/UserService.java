@@ -1,4 +1,8 @@
 package service;
 
-public class UserService {
+
+import entity.User;
+
+public interface UserService {
+    User findByUsername(String username);
 }
