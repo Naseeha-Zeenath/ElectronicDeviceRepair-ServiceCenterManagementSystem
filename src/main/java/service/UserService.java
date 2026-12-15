@@ -1,8 +1,10 @@
 package service;
 
-
+import dto.LoginDTO;
 import entity.User;
 
 public interface UserService {
-    User findByUsername(String username);
+
+    User login(LoginDTO loginDTO);
+
 }
