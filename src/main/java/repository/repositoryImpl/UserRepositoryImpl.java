@@ -1,5 +1,5 @@
 
-package repository.impl;
+package repository.repositoryImpl;
 
 import db.HibernateUtil;
 import entity.User;
