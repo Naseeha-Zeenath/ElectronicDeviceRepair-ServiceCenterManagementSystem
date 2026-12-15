@@ -2,13 +2,22 @@ package controller.Login;
 
 
 import dto.LoginDTO;
+import entity.User;
+import service.UserService;
+import service.serviceImpl.UserServiceImpl;
 
 public class LoginController {
 
-    public void login(LoginDTO loginDTO) {
+    private final UserService userService = new UserServiceImpl();
 
-        System.out.println("Username: " + loginDTO.getUsername());
-        System.out.println("Password :" + loginDTO.getPassword());
+    public User login(LoginDTO loginDTO) {
+        User user = userService.login(loginDTO);
 
+        if (user == null){
+            System.out.println("Login fail");
+            return null;
+        }
+        System.out.println("Welcome"+user.getUsername());
+        return user;
     }
 }

@@ -2,6 +2,7 @@ package controller;
 
 import controller.Login.LoginController;
 import dto.LoginDTO;
+import entity.User;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.scene.control.Button;
@@ -48,7 +49,14 @@ public class LoginPageController {
             loginDTO.setUsername(txtUserName.getText());
             loginDTO.setPassword(txtPassword.getText());
 
-            loginController.login(loginDTO);
+            User user = loginController.login(loginDTO);
+
+
+            if (user != null) {
+                showAlert("Success");
+            } else {
+                showAlert("Invalid username or password!");
+            }
 
         }
 
