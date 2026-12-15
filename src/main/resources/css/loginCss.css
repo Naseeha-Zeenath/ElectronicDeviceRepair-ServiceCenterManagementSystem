@@ -1,0 +1,81 @@
+
+.login-root {
+    -fx-background-color: #1c1c2b;
+}
+
+.logo-text {
+    -fx-text-fill: #a78bfa;
+    -fx-font-size: 42px;
+    -fx-font-weight: bold;
+}
+
+.subtitle-text {
+    -fx-text-fill: #85859b;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.welcome-text {
+    -fx-text-fill: white;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.description-text {
+    -fx-text-fill: #9292a8;
+    -fx-font-size: 14px;
+}
+
+.field-label {
+    -fx-text-fill: #dddded;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.input-field {
+    -fx-background-color: #29293b;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #77778d;
+    -fx-background-radius: 8px;
+    -fx-border-color: #414158;
+    -fx-border-radius: 8px;
+    -fx-padding: 0 15px;
+    -fx-font-size: 14px;
+}
+
+.input-field:focused {
+    -fx-border-color: #8b5cf6;
+}
+
+.login-button {
+    -fx-background-color: #7c3aed;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+
+.login-button:hover {
+    -fx-background-color: #8b5cf6;
+}
+
+.remember-checkbox {
+    -fx-text-fill: #b7b7c9;
+    -fx-font-size: 13px;
+}
+
+.forgot-link {
+    -fx-text-fill: #a78bfa;
+    -fx-font-size: 13px;
+}
+
+.footer-text {
+    -fx-text-fill: #a5a5ba;
+    -fx-font-size: 13px;
+}
+
+.copyright-text {
+    -fx-text-fill: #66667d;
+    -fx-font-size: 11px;
+}
