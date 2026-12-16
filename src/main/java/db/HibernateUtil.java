@@ -1,6 +1,7 @@
 
 package db;
 
+import entity.Customer;
 import entity.User;
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
@@ -17,6 +18,7 @@ public class HibernateUtil {
                     new Configuration().configure();
 
             configuration.addAnnotatedClass(User.class);
+            configuration.addAnnotatedClass(Customer.class);
 
             sessionFactory = configuration.buildSessionFactory();
 
