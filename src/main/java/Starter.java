@@ -12,6 +12,6 @@ public class Starter extends Application {
     public void start(Stage stage) throws Exception {
         db.HibernateUtil.getInstance().getSession().close();
         SceneManager.setStage(stage);
-        SceneManager.switchPage("/view/Login_page.fxml");
+        SceneManager.switchPage("/view/CustomerManagement_page.fxml");
     }
 }
