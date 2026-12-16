@@ -1,0 +1,423 @@
+
+/* =========================================
+   MAIN BACKGROUND
+========================================= */
+
+.main-background {
+    -fx-background-color: #080D20;
+    -fx-font-family: "Segoe UI";
+}
+
+.content-scroll {
+    -fx-background-color: #080D20;
+    -fx-background: #080D20;
+    -fx-border-color: transparent;
+}
+
+.content-scroll > .viewport {
+    -fx-background-color: #080D20;
+}
+
+.dashboard-content {
+    -fx-background-color: #080D20;
+    -fx-padding: 30;
+}
+
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.sidebar {
+    -fx-background-color: #111025;
+    -fx-padding: 25 15 20 15;
+    -fx-border-color: transparent #302E54 transparent transparent;
+    -fx-border-width: 0 1 0 0;
+}
+
+.brand-section {
+    -fx-padding: 12 5 22 5;
+}
+
+.brand-name {
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #A77BFF;
+}
+
+.brand-subtitle {
+    -fx-font-size: 11px;
+    -fx-text-fill: #B7B8D0;
+}
+
+.sidebar .separator {
+    -fx-background-color: transparent;
+    -fx-border-color: #343653;
+}
+
+.navigation {
+    -fx-padding: 10 0 0 0;
+}
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #D4D7ED;
+    -fx-font-size: 14px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 14 17 14 17;
+    -fx-background-radius: 9;
+    -fx-cursor: hand;
+}
+
+.nav-button:hover {
+    -fx-background-color: #28284D;
+    -fx-text-fill: white;
+}
+
+.nav-active {
+    -fx-background-color: #5938C7;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.nav-active:hover {
+    -fx-background-color: #704CE0;
+
+}
+
+.logout-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #A879F5;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 14 17 14 17;
+    -fx-cursor: hand;
+}
+
+.logout-button:hover {
+    -fx-background-color:#F87171 ;
+        -fx-text-fill: white;
+    -fx-background-radius: 9;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.page-title {
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+}
+
+.page-subtitle {
+    -fx-font-size: 15px;
+    -fx-text-fill: #B5B8D9;
+}
+
+.admin-name {
+    -fx-font-size: 14px;
+    -fx-text-fill: #E8E8F8;
+}
+
+.admin-arrow {
+    -fx-font-size: 17px;
+    -fx-text-fill: #C3C5DE;
+}
+
+
+/* =========================================
+   TOP SUMMARY CARDS
+========================================= */
+
+.stat-card {
+    -fx-padding: 20 22 18 22;
+    -fx-min-height: 145px;
+    -fx-pref-height: 145px;
+    -fx-background-radius: 17;
+    -fx-border-radius: 17;
+    -fx-border-width: 1.3;
+}
+
+.customer-card {
+   -fx-background-color: linear-gradient(to bottom right,
+       #403568, #292044);
+    -fx-border-color: #6254C9;
+}
+
+.repair-card {
+    -fx-background-color: linear-gradient(to bottom right,
+        #282F68, #151D43);
+    -fx-border-color: #4758B6;
+}
+
+.collection-card {
+    -fx-background-color: linear-gradient(to bottom right,
+        #17483F, #152B3E);
+    -fx-border-color: #277D76;
+}
+
+.stat-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #D9DBF4;
+}
+
+.stat-value {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+}
+
+.positive-text {
+    -fx-font-size: 13px;
+    -fx-text-fill: #D9DBF4;
+}
+
+
+/* =========================================
+   MIDDLE CONTENT CARDS
+========================================= */
+
+.content-card {
+    -fx-background-color: #171C38;
+    -fx-background-radius: 16;
+    -fx-border-color: #343B68;
+    -fx-border-width: 1.2;
+    -fx-border-radius: 16;
+    -fx-padding: 20;
+}
+
+.section-title {
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #F4F3FF;
+}
+
+.view-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #A879FF;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.view-button:hover {
+    -fx-text-fill: #C6A5FF;
+}
+
+
+/* =========================================
+   RECENT REPAIR TABLE
+========================================= */
+
+.data-table {
+    -fx-background-color: #171C38;
+    -fx-control-inner-background: #171C38;
+    -fx-control-inner-background-alt: #1C2241;
+    -fx-background-radius: 8;
+    -fx-border-color: transparent;
+    -fx-border-radius: 8;
+    -fx-table-cell-border-color: #303656;
+    -fx-padding: 0;
+}
+
+.data-table .column-header-background {
+    -fx-background-color: #292C59;
+    -fx-background-radius: 8 8 0 0;
+}
+
+.data-table .column-header,
+.data-table .filler {
+    -fx-background-color: #292C59;
+    -fx-size: 44px;
+    -fx-border-color: transparent transparent #41456D transparent;
+}
+
+.data-table .column-header .label {
+    -fx-text-fill: #F0EFFF;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 0 8 0 8;
+}
+
+.data-table .table-row-cell {
+    -fx-background-color: #171C38;
+    -fx-border-color: transparent transparent #303656 transparent;
+    -fx-cell-size: 39px;
+}
+
+.data-table .table-row-cell:odd {
+    -fx-background-color: #1C2241;
+}
+
+.data-table .table-row-cell:selected {
+    -fx-background-color: #37356D;
+}
+
+.data-table .table-cell {
+    -fx-text-fill: #F0F0FA;
+    -fx-font-size: 13px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 5 8 5 8;
+}
+
+.data-table .placeholder .label {
+    -fx-text-fill: #A9ADC8;
+    -fx-font-size: 13px;
+}
+
+.data-table .virtual-flow {
+    -fx-background-color: #171C38;
+}
+
+.data-table .scroll-bar:vertical,
+.data-table .scroll-bar:horizontal {
+    -fx-background-color: #171C38;
+}
+
+.data-table .scroll-bar .thumb {
+    -fx-background-color: #4C4D7C;
+    -fx-background-radius: 5;
+}
+
+
+/* =========================================
+   REPAIR STATUS SUMMARY
+========================================= */
+
+.status-name {
+    -fx-font-size: 12px;
+    -fx-text-fill: #E1E3F5;
+    -fx-min-width: 125px;
+}
+
+.status-count {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #F0F0FA;
+    -fx-min-width: 65px;
+    -fx-alignment: CENTER_RIGHT;
+}
+
+
+/* PROGRESS BAR COMMON STYLE */
+
+.progress-bar {
+    -fx-background-color: transparent;
+    -fx-pref-height: 14px;
+    -fx-min-height: 14px;
+    -fx-max-height: 14px;
+}
+
+.progress-bar > .track {
+    -fx-background-color: #303653;
+    -fx-background-radius: 10;
+    -fx-background-insets: 0;
+}
+
+.progress-bar > .bar {
+    -fx-background-radius: 10;
+    -fx-background-insets: 0;
+}
+
+
+/* INDIVIDUAL PROGRESS COLOURS */
+
+.received-progress > .bar {
+    -fx-background-color: #278DF5;
+}
+
+.diagnosing-progress > .bar {
+    -fx-background-color: #A04CF0;
+}
+
+.progress-orange > .bar {
+    -fx-background-color: #F4AE2E;
+}
+
+.progress-green > .bar {
+    -fx-background-color: #35D6A1;
+}
+
+.progress-lavender > .bar {
+    -fx-background-color: #A99AF5;
+}
+
+
+/* TOTAL REPAIRS */
+
+.total-repairs-text {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #F3F2FF;
+}
+
+.total-repairs-value {
+    -fx-font-size: 27px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+}
+
+
+/* =========================================
+   BOTTOM CARDS
+========================================= */
+
+.bottom-card {
+    -fx-padding: 12 20 12 20;
+    -fx-min-height: 105px;
+    -fx-pref-height: 105px;
+    -fx-max-height: 105px;
+    -fx-background-radius: 15;
+    -fx-border-radius: 15;
+    -fx-border-width: 1.3;
+}
+
+.low-stock-card {
+    -fx-background-color: linear-gradient(to bottom right,
+        #075F4D, #123B3A);
+    -fx-border-color: #24B88D;
+}
+
+.revenue-card {
+    -fx-background-color: linear-gradient(to bottom right,
+        #173D8B, #17265B);
+    -fx-border-color: #3279ED;
+}
+
+.bottom-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+}
+
+.bottom-value {
+    -fx-font-size: 29px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+}
+
+.low-stock-card .bottom-value {
+    -fx-text-fill: #40E6AA;
+}
+
+.stock-button {
+    -fx-background-color: transparent;
+    -fx-border-color: #31D9A0;
+    -fx-border-width: 1.3;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+    -fx-text-fill: #4AE9B1;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 7 18 7 18;
+    -fx-cursor: hand;
+}
+
+.stock-button:hover {
+    -fx-background-color: #126B55;
+}

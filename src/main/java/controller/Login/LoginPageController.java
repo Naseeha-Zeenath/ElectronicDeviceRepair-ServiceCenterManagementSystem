@@ -1,6 +1,5 @@
-package controller;
+package controller.Login;
 
-import controller.Login.LoginController;
 import dto.LoginDTO;
 import entity.User;
 import javafx.event.ActionEvent;
